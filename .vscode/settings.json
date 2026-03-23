@@ -1,0 +1,22 @@
+{
+    "C_Cpp.intelliSenseEngine": "default",
+    "idf.espIdfPathWin": "C:\\Users\\admin\\esp\\v5.4.1\\esp-idf",
+    "idf.pythonInstallPath": "C:\\Users\\admin\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+    "idf.openOcdConfigs": [
+        "board/esp32-wrover-kit-3.3v.cfg"
+    ],
+    "idf.portWin": "COM4",
+    "idf.toolsPathWin": "C:\\Users\\admin\\.espressif",
+    "idf.flashType": "UART",
+    "files.associations": {
+        "esp_log.h": "c",
+        "ssd1306.h": "c",
+        "esp_lcd_panel_ops.h": "c",
+        "lvgl.h": "c",
+        "esp_lcd_panel_io.h": "c",
+        "esp_lcd_panel_vendor.h": "c",
+        "freertos.h": "c",
+        "breathelight.h": "c",
+        "i2c_master.h": "c"
+    }
+}
